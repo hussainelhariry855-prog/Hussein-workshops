@@ -1,0 +1,6 @@
+{
+  "name": "Workshop Hub",
+  "description": "Smart university workshop management platform connecting practical student skills with real industry needs across Egyptian universities.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
